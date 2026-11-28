@@ -1,110 +1,89 @@
-# Cedrick Green
-### Cybersecurity Defense Engineering • Proactive Security Doctrine
+# Cedrick Green — Cyber Operations Portfolio
+### SOC Analysis • Network Defense • Incident Response • Threat Hunting
 
-> Vision becomes tangible when disciplined eyes remain focused on the betterment of tomorrow—beginning with the work we commit to today.
+This repository contains public, recruiter-verifiable cybersecurity artifacts from authorized educational and lab work.
 
----
-
-## 🔷 Emerald Deliverance Doctrine
-
-The Emerald Deliverance is a unified cybersecurity philosophy rooted in:
-
-- Awareness (Observer)
-- Structure (Architect)
-- Transformation (Evolution)
-
-This doctrine integrates:
-
-- Proactive Cybersecurity Defense
-- Educational Advancement
-- Financial Literacy & Sovereignty
-- Community Uplift & Mentorship
-
-Security is not reactive.
-Security is engineered, observed, and continuously refined.
+> **Evidence rule:** completed artifacts are linked below. Planned or developmental capabilities remain labeled as such.
 
 ---
 
-## 🧭 7S Cyber Alignment Model
+## Verified Evidence Index
 
-| Element | Function |
-|--------|--------|
-| Strategy | Threat-informed mission direction |
-| Structure | Secure architecture & segmentation |
-| Systems | Monitoring, automation, workflows |
-| Skills | Cyber analysis & engineering mastery |
-| Staff | Mentorship & team development |
-| Style | Precision, discipline, premium execution |
-| Shared Values | Focus, truth, proactive control |
-
----
-
-## 🛡️ Cyber Operations
-
-### 🔍 Threat Detection & Monitoring
-- Log analysis (Linux / Windows)
-- Network visibility & anomaly detection
-- SIEM-based thinking
-
-### ⚙️ Vulnerability Assessment
-- Nmap scanning
-- Service enumeration
-- Attack surface analysis
-
-### 🚨 Incident Response
-- Threat identification
-- Containment logic
-- System hardening
-
-### 🧠 Threat Hunting (Proactive)
-- Pattern recognition
-- Behavioral analysis
-- Pre-breach detection mindset
+| Capability | Evidence |
+|---|---|
+| SOC investigation workflow | [reports/soc_investigation_lab.md](reports/soc_investigation_lab.md) |
+| Authentication/log analysis | [reports/log_analysis_lab.md](reports/log_analysis_lab.md) |
+| Incident-response reasoning | [reports/incident_response_lab.md](reports/incident_response_lab.md) |
+| Threat-hunting hypothesis development | [reports/threat_hunting_lab.md](reports/threat_hunting_lab.md) |
+| Nmap port discovery | [scans/nmap_scan1.txt](scans/nmap_scan1.txt) |
+| Nmap service/version enumeration | [scans/service_scan1.txt](scans/service_scan1.txt) |
+| Host discovery | [network_scans/host_discovery1.txt](network_scans/host_discovery1.txt) |
+| Recon summary | [reports/recon_summary.md](reports/recon_summary.md) |
+| Completed-artifact index | [reports/lab_index.md](reports/lab_index.md) |
+| First scan report | [first_scan_report.md](first_scan_report.md) |
 
 ---
 
-## 🧪 Cyber Labs
+## Skills Demonstrated by Published Artifacts
 
-| Lab | Description |
-|----|------------|
-| Nmap Scan Lab | Network discovery & enumeration |
-| Linux Audit Lab | System inspection & analysis |
-| Vulnerability Scan | Risk identification workflow |
+### Security Operations
+- structured alert/investigation reasoning
+- authentication-log review
+- suspicious-login analysis
+- incident documentation
+- escalation/containment thinking
 
----
+### Network Analysis
+- Nmap host discovery
+- port/service enumeration
+- attack-surface review
+- evidence capture from authorized public targets such as `scanme.nmap.org`
 
-## 🎓 Education & Development
+### Incident Response
+- scenario-based investigation
+- containment planning
+- preservation-minded response documentation
 
-- University of Phoenix — Cybersecurity
-- Continuous Lab Execution
-- Certification Pathway (In Progress)
+### Threat Hunting
+- hypothesis-driven investigation
+- suspicious authentication-pattern review
+- indicator-oriented reasoning
 
----
-
-## 🤝 Community Impact
-
-- Northeast Foundation — Active Member
-- Jr JAG LBJ Early College — Youth Mentorship
-- Focus: Cybersecurity, Financial Literacy, Discipline
-
-> Discipline. Focus. Everything else aligns.
-
----
-
-## 💰 Financial Literacy & Sovereignty
-
-- Financial awareness & structured thinking
-- Economic discipline & long-term planning
-- Integration with cybersecurity for remote opportunity
+### Systems / Documentation
+- Linux command-line workflow
+- structured Markdown reporting
+- reproducible artifact indexing
+- Git/GitHub evidence publication
 
 ---
 
-## 🔐 Mission
+## Current Development Areas
 
-To build secure systems, develop disciplined minds, and create pathways for financial and technological independence through structured cybersecurity education and proactive defense.
+The following areas are active learning/development targets and should not be interpreted as completed production experience unless a linked artifact exists:
+
+- SIEM detection engineering
+- Wazuh rule/testing workflows
+- Suricata + Zeek network detection
+- packet analysis / PCAP evidence expansion
+- Python security automation
+- MITRE ATT&CK mapping
+- STIX/TAXII integration
+- cloud security
+- GRC / NIST framework implementation
 
 ---
 
-## 📫 Connect
+## Education & Mission
 
-- LinkedIn: https://linkedin.com/in/CedrickGreen
+- University of Phoenix — Cybersecurity studies in progress
+- U.S. Army veteran
+- building toward SOC Analyst / Cybersecurity Analyst / Security Operations roles
+- pursuing employer-funded or apprenticeship-funded industry certifications
+
+---
+
+## Evidence Standard
+
+`Define → Baseline → Build → Test → Measure → Audit → Refine`
+
+Only authorized, synthetic, sanitized, or public-safe evidence is published.
