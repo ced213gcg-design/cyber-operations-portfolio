@@ -1,65 +1,17 @@
-# Cyber Lab Index
+# Cyber Operations Evidence Index
 
-## Completed Artifacts
-- scans/nmap_scan1.txt
-- network_scans/host_discovery1.txt
+This index separates written exercises from historical lab artifacts.
 
-## Notes
-- nmap_scan1.txt contains a service/version scan against scanme.nmap.org
-- host_discovery1.txt contains a host discovery scan result
+## Defensive scenarios and workflows
 
-## Purpose
-This repository documents authorized cybersecurity lab exercises, reconnaissance practice, and defensive skill development.
+- [SOC investigation](soc_investigation_lab.md) — suspicious-authentication scenario and escalation reasoning.
+- [Log analysis](log_analysis_lab.md) — failed and successful sign-in correlation.
+- [Incident response](incident_response_lab.md) — simulated workstation investigation, containment planning, and evidence capture.
+- [Threat hunting](threat_hunting_lab.md) — authentication hypothesis and validation questions.
 
+## Historical documentation
 
-On Sun, Mar 15, 2026 at 8:06 AM Cedrick Green <ced213g.cg@gmail.com> wrote:
-mkdir -p reports
-nano reports/lab_index.md
+- [Repository overview](../README.md#start-here) — primary portfolio entry point.
+- [Lab architecture and evidence standard](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio) — how the wider CCC lab documents authorized scope and separates completed work from development.
 
-
-On Sun, Mar 15, 2026 at 8:05 AM Cedrick Green <ced213g.cg@gmail.com> wrote:
-nano reports/lab_index.md
-
-
-On Sun, Mar 15, 2026 at 8:03 AM Cedrick Green <ced213g.cg@gmail.com> wrote:
-# Cyber Lab Index
-
-## Completed Artifacts
-- scans/nmap_scan1.txt
-- network_scans/host_discovery1.txt
-
-## Notes
-- `nmap_scan1.txt` contains a service/version scan against scanme.nmap.org
-- `host_discovery1.txt` contains a host discovery scan result
-
-## Purpose
-This repository documents authorized cybersecurity lab exercises, reconnaissance practice, and defensive skill development.
-## HTTP Header Analysis
-
-Tool Used:
-curl
-
-Command Executed:
-curl -I http://scanme.nmap.org > notes/http_headers_scanme.txt
-
-Purpose:
-Capture HTTP response headers from the server to analyze basic web service information and identify exposed server details.
-
-Findings:
-- HTTP response headers successfully collected
-- Server header revealed Apache httpd
-- Connection and content behavior visible
-- Useful for reconnaissance and web security review
-
-Skills Demonstrated:
-- HTTP header inspection
-- Web reconnaissance
-- Linux command line workflow
-- Security documentation
-- SOC Investigation Lab
-- Log Analysis Lab — reports/log_analysis_lab.md
-- Log Analysis Lab — reports/log_analysis_lab.md
-
-
-
-
+These are portfolio records, not claims of production SOC employment or live operational capability.
