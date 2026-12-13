@@ -1,89 +1,22 @@
-# Cedrick Green — Cyber Operations Portfolio
-### SOC Analysis • Network Defense • Incident Response • Threat Hunting
+# Cedrick Green | Cyber Operations Portfolio
 
-This repository contains public, recruiter-verifiable cybersecurity artifacts from authorized educational and lab work.
+An evidence-first portfolio for entry-level security operations, technical support and defensive documentation, part of **CCC-LIVE-CYBERVERSE**.
 
-> **Evidence rule:** completed artifacts are linked below. Planned or developmental capabilities remain labeled as such.
+## Start here
 
----
+| Case study | Evidence type | What to review |
+| --- | --- | --- |
+| [Authentication log analysis](reports/log_analysis_lab.md) | Guided lab exercise | What makes a failed sign-in worth escalation? Look at correlation and whether successful access followed. |
+| [SOC investigation](reports/soc_investigation_lab.md) | Scenario write-up | How observations become analyst notes and a proposed next step. |
+| [Incident response](reports/incident_response_lab.md) | Simulated incident | How evidence is preserved and containment and recovery are proposed. |
+| [Threat hunting](reports/threat_hunting_lab.md) | Hypothesis exercise | What evidence would support or weaken an authentication-abuse hypothesis. |
 
-## Verified Evidence Index
+[Artifact index](reports/lab_index.md) · [Broader CCC SOC lab](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio) · [Cedrick’s profile](https://github.com/ced213gcg-design)
 
-| Capability | Evidence |
-|---|---|
-| SOC investigation workflow | [reports/soc_investigation_lab.md](reports/soc_investigation_lab.md) |
-| Authentication/log analysis | [reports/log_analysis_lab.md](reports/log_analysis_lab.md) |
-| Incident-response reasoning | [reports/incident_response_lab.md](reports/incident_response_lab.md) |
-| Threat-hunting hypothesis development | [reports/threat_hunting_lab.md](reports/threat_hunting_lab.md) |
-| Nmap port discovery | [scans/nmap_scan1.txt](scans/nmap_scan1.txt) |
-| Nmap service/version enumeration | [scans/service_scan1.txt](scans/service_scan1.txt) |
-| Host discovery | [network_scans/host_discovery1.txt](network_scans/host_discovery1.txt) |
-| Recon summary | [reports/recon_summary.md](reports/recon_summary.md) |
-| Completed-artifact index | [reports/lab_index.md](reports/lab_index.md) |
-| First scan report | [first_scan_report.md](first_scan_report.md) |
+## Evidence standard
 
----
+Separate the observation from the inference. Document known scope, evidence, recommendation, and any unresolved question. A worked scenario is educational evidence; it does not represent a production incident or a customer engagement. Existing historical artifacts are indexed separately from guided exercises.
 
-## Skills Demonstrated by Published Artifacts
+## Work inquiries
 
-### Security Operations
-- structured alert/investigation reasoning
-- authentication-log review
-- suspicious-login analysis
-- incident documentation
-- escalation/containment thinking
-
-### Network Analysis
-- Nmap host discovery
-- port/service enumeration
-- attack-surface review
-- evidence capture from authorized public targets such as `scanme.nmap.org`
-
-### Incident Response
-- scenario-based investigation
-- containment planning
-- preservation-minded response documentation
-
-### Threat Hunting
-- hypothesis-driven investigation
-- suspicious authentication-pattern review
-- indicator-oriented reasoning
-
-### Systems / Documentation
-- Linux command-line workflow
-- structured Markdown reporting
-- reproducible artifact indexing
-- Git/GitHub evidence publication
-
----
-
-## Current Development Areas
-
-The following areas are active learning/development targets and should not be interpreted as completed production experience unless a linked artifact exists:
-
-- SIEM detection engineering
-- Wazuh rule/testing workflows
-- Suricata + Zeek network detection
-- packet analysis / PCAP evidence expansion
-- Python security automation
-- MITRE ATT&CK mapping
-- STIX/TAXII integration
-- cloud security
-- GRC / NIST framework implementation
-
----
-
-## Education & Mission
-
-- University of Phoenix — Cybersecurity studies in progress
-- U.S. Army veteran
-- building toward SOC Analyst / Cybersecurity Analyst / Security Operations roles
-- pursuing employer-funded or apprenticeship-funded industry certifications
-
----
-
-## Evidence Standard
-
-`Define → Baseline → Build → Test → Measure → Audit → Refine`
-
-Only authorized, synthetic, sanitized, or public-safe evidence is published.
+Remote SOC Analyst I, technical support, recovery runbooks, security procedures, and evidence QA: [ccclivecyberverse@gmail.com](mailto:ccclivecyberverse@gmail.com).
